@@ -1,0 +1,5 @@
+nslookup guvi.in
+ping guvi.in
+top
+free -h
+telnet guvi.com 9000
